@@ -9,13 +9,13 @@
 - Change the README.md for better sight
 ---
 
-## Future Goals & Roadmap
+## Future Goals & Roadmap - Closed
 
-### Phase 1: Smart Contract Implementation - Now
+### Phase 1: Smart Contract Implementation - Finished(Check folder Blockchain practice, file: smartcontract.sol)
 - **Core Ledger Contract (Solidity):** Develop a smart contract to manage test balances and transfers using Ethereum wallet addresses (`address`).
 - **Smart Contracts:** Develop core smart contracts and enforce contract validation rules.
 - **Remix VM Testing:** Compile, deploy, and test the contract in Remix VM (to verify both successful transfers and to reject invalid operations).
 
-### Phase 2: Testnet Deployment
+### Phase 2: Testnet Deployment - Verified
 - **Testnet Deployment:** Deploy the verified contract to the **Sepolia** testnet and initiate transactions using **MetaMask**.
-- **Parsing JSON:** Build an external script (Python) to parse the exported `users.json` and `transactions.json` in order to enter test data into the contract, and compare state results.
+
